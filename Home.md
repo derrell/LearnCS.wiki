@@ -1,1 +1,1 @@
-Welcome to the LearnCS wiki!
+Welcome to the LearnCS! wiki.
